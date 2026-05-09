@@ -5,7 +5,7 @@ import axios from 'axios';
  * 
  * Centralized service for communicating with the FastAPI backend.
  */
-const API_BASE_URL = import.meta.env.VITE_API_URL || 'http://127.0.0.1:8000';
+const API_BASE_URL = import.meta.env.VITE_API_URL || 'https://smartretailbackend-fda0amcgc4hjbabs.koreacentral-01.azurewebsites.net';
 
 // Create an Axios instance with standard configuration
 const apiClient = axios.create({
