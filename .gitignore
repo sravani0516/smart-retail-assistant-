@@ -1,0 +1,61 @@
+# ======================
+# ENV FILES (IMPORTANT)
+# ======================
+.env
+.env.*
+*.env
+
+# ======================
+# PYTHON
+# ======================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+env/
+.venv/
+
+# ======================
+# LOGS
+# ======================
+*.log
+
+# ======================
+# NODE / FRONTEND
+# ======================
+node_modules/
+dist/
+build/
+
+# ======================
+# JUPYTER / NOTEBOOKS
+# ======================
+.ipynb_checkpoints/
+
+# ======================
+# IDE / SYSTEM FILES
+# ======================
+.vscode/
+.idea/
+.DS_Store
+
+# ======================
+# ML / MODEL FILES (IMPORTANT FOR YOUR PROJECT)
+# ======================
+*.pkl
+*.h5
+*.pt
+*.bin
+*.onnx
+
+# ======================
+# DATA (if sensitive or large)
+# ======================
+data/raw/
+data/processed/
+
+# ======================
+# CACHE
+# ======================
+.cache/
